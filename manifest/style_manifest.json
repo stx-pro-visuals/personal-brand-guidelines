@@ -1,0 +1,21 @@
+{
+  "style_handle": "alexis_castrejon_kit",
+  "collection_id": "c08852c1-420a-493f-a0e9-ba02449da3b1",
+  "base_id": "Gemini_Generated_Image_454de1f02e5d9c33",
+  "palette": {
+    "background": "#F5F5F4",
+    "primary": "#A3A3A3",
+    "secondary": "#1F1F1F"
+  },
+  "typography": {
+    "font_family": "Space Mono",
+    "font_weight": "700"
+  },
+  "segments": ["ALEXIS", "\n", "CASTREJON"],
+  "required_strings": ["ALEXIS", "CASTREJON"],
+  "safe_use": {
+    "lock_spelling": true,
+    "allow_unrequested_copy": false,
+    "license": "Apache-2.0"
+  }
+}
