@@ -1,0 +1,8 @@
+{
+  "name": "personal-brand-guidelines",
+  "compatibility_date": "2026-12-28",
+  "assets": {
+    "directory": "./canvas",
+    "not_found_handling": "single-page-application"
+  }
+}
